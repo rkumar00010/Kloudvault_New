@@ -768,11 +768,6 @@ export default function KloudFiles() {
             <div>
               <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-sky-600">Company</h3>
               <ul className="mt-4 space-y-2.5 text-sm text-slate-700">
-                <li>
-                  <Link href="/our-story" className="hover:text-sky-600">
-                    About Us
-                  </Link>
-                </li>
                 {["Careers", "Press", "Contact"].map((t) => (
                   <li key={t}>
                     <Link href={CONTACT} target="_blank" rel="noopener noreferrer" className="hover:text-sky-600">

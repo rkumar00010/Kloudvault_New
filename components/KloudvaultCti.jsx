@@ -719,7 +719,6 @@ export default function KloudvaultCti() {
               <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-sky-600">Company</h3>
               <ul className="mt-4 space-y-2.5 text-sm text-slate-700">
                 {[
-                  { t: "About Us", href: "/our-story" },
                   { t: "Careers", href: "https://360cti.com/contact/" },
                   { t: "Press", href: "https://360cti.com/contact/" },
                   { t: "Contact", href: "https://360cti.com/contact/" },
